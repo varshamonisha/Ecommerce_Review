@@ -1,0 +1,18 @@
+PROJECT DATASET DOCUMENTATION
+
+Project: Ecommerce Review Analysis
+
+Required minimum:
+1. 10,000 customer reviews
+2. 3 public sources
+3. 3 product categories
+
+For every dataset record:
+- Dataset name
+- Original source URL
+- Licence
+- Download date
+- Number of records
+- Product categories
+- Original column names
+- Preprocessing performed

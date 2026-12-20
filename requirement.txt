@@ -1,0 +1,14 @@
+@"
+pandas
+numpy
+scikit-learn
+nltk
+matplotlib
+seaborn
+plotly
+streamlit
+sentence-transformers
+faiss-cpu
+neo4j
+joblib
+"@ | Set-Content requirements.txt
