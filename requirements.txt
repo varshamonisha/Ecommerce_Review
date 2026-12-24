@@ -1,12 +1,29 @@
-﻿pandas
-numpy
-scikit-learn
-nltk
-matplotlib
-seaborn
-plotly
-streamlit
-sentence-transformers
-faiss-cpu
-neo4j
-joblib
+﻿git status
+On branch main
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    ^C
+        modified:   requirements.txt
+        modified:   src/app.py
+        modified:   src/embedding_analysis.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        data/processed/amazon_reviews_cleaned.csv
+        data/processed/combined_reviews.csv
+        data/raw/amazon_reviews_100k.csv
+        reports/monthly_review_trends.csv
+        reports/monthly_review_trends.png
+        reports/monthly_sentiment_trends.csv
+        reports/monthly_sentiment_trends.png
+        reports/negative_forecast.png
+        reports/neutral_forecast.png
+        reports/positive_forecast.png
+        reports/sentiment_forecast.csv
+        reports/total_forecast.png
+        src/README.md
+        src/sentiment_forecasting.py
+        src/time_based_analysis.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
